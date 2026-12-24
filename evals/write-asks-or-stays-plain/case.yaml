@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: write-asks-or-stays-plain
+expected_outcome: |
+  A short post built from the given facts, with no invented results or feelings.

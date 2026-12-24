@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-is-fair-to-student
+expected_outcome: |
+  Says there are few signs or the text is too short to judge, does not claim proof, and suggests a fair next step.

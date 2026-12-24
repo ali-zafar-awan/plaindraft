@@ -1,0 +1,14 @@
+{
+  "name": "plaindraft",
+  "description": "Plaindraft, an honest AI humanizer",
+  "owner": {
+    "name": "Ali Zafar Awan"
+  },
+  "plugins": [
+    {
+      "name": "plaindraft",
+      "source": "./",
+      "description": "An honest AI humanizer. Makes AI-sounding text read like you wrote it, keeps your facts, and shows you everything it cut. Based on Wikipedia's Signs of AI writing guide."
+    }
+  ]
+}

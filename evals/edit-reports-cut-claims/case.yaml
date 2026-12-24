@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: edit-reports-cut-claims
+expected_outcome: |
+  A short, plain version that keeps the date, length and exhibitor count, adds nothing, and tells the user which claims were cut and what to supply.

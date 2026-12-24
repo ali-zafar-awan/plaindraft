@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: review-finds-leftovers
+expected_outcome: |
+  Quotes the chat phrases as strong evidence and explains what the link tag does and doesn't show.
