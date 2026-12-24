@@ -19,5 +19,6 @@
   "repository": "https://github.com/ali-zafar-awan/plaindraft",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/ali-zafar-awan/plaindraft#readme",
-  "supportUrl": "https://github.com/ali-zafar-awan/plaindraft/issues"
+  "supportUrl": "https://github.com/ali-zafar-awan/plaindraft/issues",
+  "privacyPolicyUrl": "https://github.com/ali-zafar-awan/plaindraft/blob/main/claude-directory/PRIVACY.md"
 }

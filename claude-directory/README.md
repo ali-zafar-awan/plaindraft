@@ -24,7 +24,7 @@ Share a sample of your own writing if you want the result to follow your style.
 
 ## What it reads and sends
 
-The plugin is a set of written instructions for Claude. It has no scripts, servers or connectors, and it collects and stores nothing. If your text cites links and you ask about them, Claude may open those links to check them.
+The plugin is a set of written instructions for Claude. It has no scripts, servers or connectors, and it collects and stores nothing. If your text cites links and you ask about them, Claude may open those links to check them. The [privacy policy](PRIVACY.md) says the same in more detail.
 
 ## Limits
 

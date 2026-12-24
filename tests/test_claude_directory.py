@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from build_claude_directory import build  # noqa: E402
 
 FOLDER = ROOT / "claude-directory"
-BY_HAND = {Path("README.md"), Path(".claude-plugin/icon.png")}
+BY_HAND = {Path("README.md"), Path("PRIVACY.md"), Path(".claude-plugin/icon.png")}
 
 
 class ClaudeDirectory(unittest.TestCase):

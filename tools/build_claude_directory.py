@@ -6,7 +6,7 @@ or the version:
 
     python3 tools/build_claude_directory.py
 
-README.md and the icon in claude-directory/ are kept by hand.
+README.md, PRIVACY.md and the icon in claude-directory/ are kept by hand.
 """
 
 import json
@@ -54,6 +54,7 @@ def build():
     manifest["icon"] = "./.claude-plugin/icon.png"
     manifest["documentationUrl"] = manifest["repository"] + "#readme"
     manifest["supportUrl"] = manifest["repository"] + "/issues"
+    manifest["privacyPolicyUrl"] = manifest["repository"] + "/blob/main/claude-directory/PRIVACY.md"
     files[Path(".claude-plugin/plugin.json")] = json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
     return files
 
